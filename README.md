@@ -22,6 +22,8 @@ Key: ```✅ = Works; ❌ = Broken; 🟨 Untested;```
 
 ❌ Metal
 
+🟨 Audio
+
 ❌ Correct Resolution
 
 ✅ RAM
